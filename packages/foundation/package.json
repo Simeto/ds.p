@@ -1,0 +1,23 @@
+{
+  "name": "@ds.p/foundation",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "types": "dist/types/index.d.ts",
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "devDependencies": {
+    "@babel/preset-env": "^7.28.5",
+    "@babel/preset-react": "^7.28.5",
+    "@babel/preset-typescript": "^7.28.5",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "tsc --build",
+    "dev": "yarn build -w",
+    "test": "jest --verbose",
+    "test:watch": "yarn test --watch"
+  }
+}

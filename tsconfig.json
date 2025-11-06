@@ -1,0 +1,17 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/foundation" },
+    { "path": "packages/scss" },
+    { "path": "packages/components" }
+  ],
+  "compilerOptions": {
+    "composite": true,
+    "baseUrl": ".",
+    "paths": {
+      "@ds.p/foundation": ["packages/foundation/src/index.ts"],
+      "@ds.p/scss": ["packages/scss/src/index.ts"],
+      "@ds.p/components": ["packages/components/src/index.ts"]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "@ds.p/core",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build": "npx lerna run build --stream --sort --concurrency 1",
+    "dev": "npx lerna run dev --stream",
+    "test": "yarn lerna run test --stream",
+    "clean": "rimraf \"node_modules\" .turbo .nx yarn.lock",
+    "clean:dist": "rimraf \"packages/*/dist\"",
+    "clean:cache": "rimraf \"node_modules/.cache\" && yarn cache clean",
+    "clean:deep": "npx lerna clean --yes && yarn clean:cache && yarn clean && yarn clean:dist",
+    "rebuild": "yarn clean:deep && yarn install && yarn build",
+    "commit": "yarn git-cz",
+    "storybook:build": "yarn build && yarn lerna run build-storybook"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^20.1.0",
+    "@commitlint/config-conventional": "^20.0.0",
+    "commitizen": "^4.3.1",
+    "cz-conventional-changelog": "^3.3.0",
+    "husky": "^9.1.7",
+    "lerna": "^9.0.0",
+    "rimraf": "^5.0.0",
+    "typescript": "^5.6.3"
+  },
+  "workspaces": {
+    "packages": [
+      "packages/*",
+      "playgrounds/*"
+    ],
+    "nohoist": [
+      "**/normalize-scss",
+      "**/normalize-scss/**"
+    ]
+  },
+  "dependencies": {
+    "normalize-scss": "^8.0.0"
+  },
+  "husky": {
+    "hooks": {
+      "commit-msg": "commitlint -E HUSKY_GIT_PARAMS"
+    }
+  },
+  "config": {
+    "commitizen": {
+      "path": "cz-conventional-changelog"
+    }
+  }
+}

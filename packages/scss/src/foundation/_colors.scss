@@ -1,0 +1,39 @@
+@use "variables" as *;
+/* =============================================
+=            Global text colors            =
+============================================= */
+
+$body-text-color: var(--dsp-body-text-color, $dark) !default;
+$body-bg-color: var(--dsp-body-bg-color, $white) !default;
+
+/* =====  End of Global text colors  ====== */
+
+/* =============================================
+=            Buttons            =
+============================================= */
+
+$btn-primary-color: var(--dsp-btn-primary-color, $white) !default;
+$btn-primary-bg: var(--dsp-btn-primary-bg, $green) !default;
+$btn-primary-bg-hover: var(--dsp-btn-primary-bg-hover, $green-light) !default;
+
+/* =====  End of Buttons  ====== */
+
+/* =============================================
+=                     Forms                   =
+============================================= */
+
+$form-border-color: var(--dsp-form-border-color, $white-dark) !default;
+$form-bg-color: var(--dsp-form-bg-color, $white) !default;
+$form-bg-option-selected: var(--dsp-form-bg-option-selected, $green) !default;
+$form-color-option-selected: var(
+  --dsp-form-color-option-selected,
+  $white
+) !default;
+$form-bg-color-hover: var(--dsp-form-bg-color-hover, $white-dark) !default;
+$form-color: var(--dsp-form-color, $dark) !default;
+$form-bg: var(--dsp-form-bg, $white) !default;
+$form-error-color: var(--dsp-form-error-color, $red) !default;
+$form-error-border: var(--dsp-form-error-border, $red) !default;
+$form-border-focus-color: var(--dsp-form-border-focus-color, $green) !default;
+
+/* =====  End of Forms  ====== */

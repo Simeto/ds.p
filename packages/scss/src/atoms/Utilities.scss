@@ -1,0 +1,10 @@
+@use 'foundation' as *;
+
+@each $size, $value in $spacing {
+  .dsp-width-#{$size} {
+    width: $value;
+  }
+  .dsp-height-#{$size} {
+    height: $value;
+  }
+}

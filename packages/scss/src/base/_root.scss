@@ -1,0 +1,28 @@
+@use '../foundation/variables' as *;
+
+:root {
+  --dsp-body-text-color: #{$dark};
+  --dsp-body-bg-color: #{$white};
+  --dsp-btn-primary-color: #{$white};
+  --dsp-btn-primary-bg: #{$green};
+  --dsp-btn-primary-bg-hover: #{$green-light};
+  --dsp-forms-color: #{$dark};
+  --dsp-forms-bg: #{$white};
+  --dsp-error-color: #{$red};
+  --dsp-error-border: #{$red};
+  --dsp-form-border-focus-color: #{$green};
+  --dsp-h1-font-size: #{$h-1};
+  --dsp-h2-font-size: #{$h-2};
+  --dsp-h3-font-size: #{$h-3};
+  --dsp-h4-font-size: #{$h-4};
+  --dsp-h5-font-size: #{$h-5};
+  --dsp-h6-font-size: #{$h-6};
+  --dsp-h1-text-weight: #{$fw-black};
+  --dsp-h2-text-weight: #{$fw-semibold};
+  --dsp-h3-text-weight: #{$fw-bold};
+  --dsp-h4-text-weight: #{$fw-medium};
+  --dsp-h5-text-weight: #{$fw-normal};
+  --dsp-h6-text-weight: #{$fw-light};
+  --dsp-body-font-size: #{$fs-sm};
+  --dsp-body-font-weight: #{$fw-normal};
+}

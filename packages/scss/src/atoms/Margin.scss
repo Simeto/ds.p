@@ -1,0 +1,15 @@
+@use 'foundation' as *;
+
+$sides: left, right, top, bottom;
+
+@each $space, $value in $spacing {
+  .dsp-margin-#{$space} {
+    margin: $value;
+  }
+
+  @each $side in $sides {
+    .dsp-margin-#{$side}-#{$space} {
+      margin-#{$side}: $value;
+    }
+  }
+}
